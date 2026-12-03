@@ -1,0 +1,19 @@
+/BACKEND/.env
+/BACKEND/node_modules/
+/BACKEND/uploads/
+/FRONTEND/.env
+/FRONTEND/.env.*
+/FRONTEND/node_modules/
+/FRONTEND/dist/
+/DATABASE/assignment 9 advance dbms.sql
+
+# Keep local configuration and generated files out of commits.
+.env
+.env.*
+!.env.example
+**/node_modules/
+*.log
+npm-debug.log*
+coverage/
+.DS_Store
+Thumbs.db
